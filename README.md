@@ -6,11 +6,13 @@
 
 </div>
 
+<img src="assets/udbhav.webp" alt="Udbhav Sai Karthik Metla" width="170" align="right">
+
 I'm a Computer Science undergraduate at **SRM University-AP** and an Associate at **Next Tech Lab AP**. I like taking an idea to something you can click, usually with a team and a deadline. Most of what I build is agentic AI, and I care about one question: *can you check what it did?*
 
 **Right now:** leading Team Kanyarasi, shortlisted for **Hack With Hyderabad 4.0** at the Microsoft office in Hyderabad. 21,895 people registered.
 
-<br>
+<br clear="all">
 
 ## Achievements
 
