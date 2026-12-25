@@ -16,7 +16,7 @@ I'm a Computer Science undergraduate at **SRM University-AP** and an Associate a
 
 ## Achievements
 
-**6x hackathon winner.** Five of them: **NASA Space Apps**, **GENESIS 2026**, **INFINITUS '26**, **Google Solution Hunt** and **ImmersiveX Ideathon**.
+**6x hackathon winner**, including **NASA Space Apps**, **GENESIS 2026**, **INFINITUS '26**, **Google Solution Hunt** and **ImmersiveX Ideathon**.
 
 <table>
 <tr>
