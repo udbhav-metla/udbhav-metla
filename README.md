@@ -21,7 +21,7 @@ I'm a Computer Science undergraduate at **SRM University-AP** and an Associate a
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/win-space-apps.jpg" alt="Udbhav and a teammate on stage at VIT-AP, holding their award and certificate" width="100%">
+<img src="assets/win-space-apps.jpg" alt="Udbhav receiving the NASA Space Apps certificate from the Vice-Chancellor of VIT-AP, with a teammate" width="100%">
 
 ### 🥇 NASA Space Apps, Amaravati
 **Winners, plus the Best Art & Technology Award**
