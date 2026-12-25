@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Udbhav Sai Karthik Metla</title>
+<meta name="description" content="Udbhav Sai Karthik Metla builds AI agents that remember, show their sources, and ask before they act. 6x hackathon winner, Computer Science at SRM University-AP.">
+<meta name="theme-color" content="#0f3730">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Udbhav Sai Karthik Metla">
+<meta property="og:description" content="I build AI agents that remember, show their sources, and ask before they act.">
+<meta property="og:url" content="https://udbhav-metla.github.io/udbhav-metla/">
+<meta property="og:image" content="https://udbhav-metla.github.io/udbhav-metla/assets/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f3730'/%3E%3Cpath d='M6 23 13 11l7 8 6-11' fill='none' stroke='%23f5c433' stroke-width='2'/%3E%3Cg fill='%23f5c433'%3E%3Ccircle cx='6' cy='23' r='3'/%3E%3Ccircle cx='13' cy='11' r='3'/%3E%3Ccircle cx='20' cy='19' r='3'/%3E%3Ccircle cx='26' cy='8' r='3'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="bar">
+  <a class="home" href="#top">Udbhav Metla</a>
+  <nav aria-label="Main">
+    <a href="#wins">Wins</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="sky" id="sky" aria-label="Introduction and hackathon wins">
+  <div class="stage">
+    <canvas aria-hidden="true"></canvas>
+
+    <div class="hero">
+      <h1>Udbhav Sai<br>Karthik Metla</h1>
+      <p>I build AI agents that remember, show their sources, and ask before they act.</p>
+      <p class="gold">6x hackathon winner</p>
+    </div>
+
+    <div class="labels"></div>
+
+    <div class="stops" id="wins">
+      <article class="stop" data-label="NASA Space Apps">
+        <figure><img src="assets/win-space-apps.jpg" width="480" height="360" alt="Udbhav and a teammate on stage at VIT-AP, holding their award and certificate"></figure>
+        <div class="text">
+          <h2>NASA Space Apps</h2>
+          <p class="gold">Winners, and Best Art &amp; Technology Award</p>
+          <p>November 2026, Amaravati, at VIT-AP. Our project was <a href="https://github.com/yugal-07/NEBULITH">NEBULITH</a>: explore the Moon and Mars through places on Earth.</p>
+        </div>
+      </article>
+      <article class="stop" data-label="GENESIS">
+        <figure><img src="assets/win-genesis.jpg" width="1200" height="900" alt="The GENESIS team of five at their table, with the gold Track Winner plate inset"></figure>
+        <div class="text">
+          <h2>GENESIS 2026</h2>
+          <p class="gold">Track winner, 1st in our domain</p>
+          <p>September 2026. A 36-hour national-level hackathon by the IEEE student chapter at SRM University-AP.</p>
+        </div>
+      </article>
+      <article class="stop" data-label="Google Solution Hunt">
+        <figure><img src="assets/win-google.jpg" width="960" height="720" alt="Udbhav holding up the prize cheque from the Google Solution Hunt Challenge"></figure>
+        <div class="text">
+          <h2>Google Solution Hunt</h2>
+          <p class="gold">3rd prize, Team Techbros</p>
+          <p>September 2026. Run by Google Developer Groups at SRM University-AP.</p>
+        </div>
+      </article>
+      <article class="stop" data-label="INFINITUS">
+        <figure><img src="assets/win-infinitus.jpg" width="960" height="720" alt="INFINITUS 2026 first runner-up trophy beside three certificates of achievement"></figure>
+        <div class="text">
+          <h2>INFINITUS '26</h2>
+          <p class="gold">1st runner-up</p>
+          <p>February 2026, SRM University-AP. With <a href="https://github.com/Ashwath-Raj">Ashwath Raj</a> and Jaswanth Kumar Kondameeda.</p>
+        </div>
+      </article>
+      <article class="stop" data-label="ImmersiveX">
+        <figure><img src="assets/win-immersivex.jpg" width="855" height="641" alt="PathVerse dashboard asking: Ready to discover your future self?"></figure>
+        <div class="text">
+          <h2>ImmersiveX Ideathon</h2>
+          <p class="gold">2nd runner-up</p>
+          <p>August 2026. PathVerse lets you try out a career in a simulation before you choose it.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="rules" aria-labelledby="rules-h">
+  <h2 id="rules-h">Can you check what it did?</h2>
+  <p class="lead">I ask that about every agent I build. It comes down to three habits.</p>
+  <dl>
+    <div>
+      <dt>It remembers</dt>
+      <dd>Ember drafts replies from a maintainer's past answers. In a scripted test on 10 real issues, the last three drafts needed 0% rewriting with memory and 84% without.</dd>
+    </div>
+    <div>
+      <dt>It shows its sources</dt>
+      <dd>PathSaakshi pins every contradiction in a highway report to the exact page or spreadsheet cell, so an officer can look before deciding.</dd>
+    </div>
+    <div>
+      <dt>It asks first</dt>
+      <dd>ProofShift can find a double refund, write the fix and test it overnight. A person still approves the merge.</dd>
+    </div>
+  </dl>
+</section>
+
+<section class="projects" id="projects" aria-labelledby="projects-h">
+  <h2 id="projects-h">Projects</h2>
+
+  <div class="grid">
+    <article class="wide">
+      <picture><source srcset="assets/ember-still.webp" media="(prefers-reduced-motion: reduce)"><img src="assets/ember.webp" width="800" height="450" loading="lazy" alt="Ember's hand-drawn walkthrough of a maintainer's desk"></picture>
+      <div>
+        <h3>Ember</h3>
+        <p>An inbox for open-source maintainers, so they answer each question once. It drafts the next reply in their voice and flags any command they never approved.</p>
+        <p class="with">With <a href="https://github.com/Ashwath-Raj">Ashwath Raj</a> and <a href="https://github.com/TechyCoderzx">Shoaib Junaid Khan</a></p>
+        <p class="links"><a href="https://ember-inky-five.vercel.app">Try Ember</a> <a href="https://youtu.be/K2NT_J3pmEQ">Watch the demo</a> <a href="https://github.com/udbhav-metla/Ember">Code</a></p>
+      </div>
+    </article>
+
+    <article>
+      <picture><source srcset="assets/partpulse-still.webp" media="(prefers-reduced-motion: reduce)"><img src="assets/partpulse.webp" width="640" height="360" loading="lazy" alt="PartPulse's 3D metro train crossing Nagpur at night"></picture>
+      <h3>PartPulse</h3>
+      <p>Type the spare part that stopped your factory line, the way you'd text it, and see which nearby store has it. A prototype for Nagpur, told on a 3D metro ride.</p>
+      <p class="links"><a href="https://partpulse-self.vercel.app">Try PartPulse</a> <a href="https://youtu.be/s4V0t3qlQTg">Watch the demo</a> <a href="https://github.com/udbhav-metla/PartPulse">Code</a></p>
+    </article>
+
+    <article>
+      <picture><source srcset="assets/proofshift-still.webp" media="(prefers-reduced-motion: reduce)"><img src="assets/proofshift.webp" width="1280" height="720" loading="lazy" alt="ProofShift's story of a refund that gets paid twice"></picture>
+      <h3>ProofShift</h3>
+      <p>Agents that hunt for refunds paid twice, then write a fix and a test. I worked on checkpoints, repair controls, quality gates and the six-hour run. All payments are simulated.</p>
+      <p class="with">With <a href="https://github.com/Ashwath-Raj">Ashwath Raj</a></p>
+      <p class="links"><a href="https://youtu.be/q-sj-55xFHQ">Watch the demo</a> <a href="https://github.com/Ashwath-Raj/Rockerzz-Night-Shift-">Code</a></p>
+    </article>
+
+    <article class="wide flip">
+      <img src="assets/nebulith.jpg" width="1200" height="676" loading="lazy" alt="NEBULITH home screen with a 3D Earth: Explore worlds. Discover connections.">
+      <div>
+        <h3>NEBULITH</h3>
+        <p>Matches places on Earth to landing sites on the Moon and Mars, using real terrain data, then lets you test-drive a rover there. Our NASA Space Apps winner.</p>
+        <p class="with">Team project</p>
+        <p class="links"><a href="https://nebulith-ui.onrender.com/">Try NEBULITH</a> <a href="https://github.com/yugal-07/NEBULITH">Code</a></p>
+      </div>
+    </article>
+  </div>
+
+  <h3 class="more-h">More to look through</h3>
+  <ul class="more">
+    <li><a href="https://github.com/udbhav-metla/PathSaakshi">PathSaakshi</a><span>Cross-checks a whole highway project report. 14 documents, 1,964 checks, about 5 seconds, and no language model deciding a finding.</span></li>
+    <li><a href="https://github.com/udbhav-metla/sde-agent-starter-kit">SDE Agent Starter Kit</a><span>Takes a GitHub issue to a tested change, with a separate approval for each action.</span></li>
+    <li><a href="https://github.com/udbhav-metla/Trotter-Noise-Benchmark">Trotter Noise Benchmark</a><span>Do more steps make a quantum simulation better, or just noisier? 108 circuit setups, and an answer.</span></li>
+    <li><a href="https://github.com/udbhav-metla/Evacuate-AI">Evacuate AI</a><span>Draw a floor plan, block an exit, and watch where the crowd gets stuck.</span></li>
+    <li><a href="https://github.com/udbhav-metla/SpotSense">SpotSense</a><span>A C++ parking system that lets a bike use an empty car bay, but keeps some free for cars.</span></li>
+  </ul>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-h">
+  <img class="me" src="assets/udbhav.webp" width="720" height="720" loading="lazy" alt="Udbhav Sai Karthik Metla">
+  <div class="bio">
+    <h2 id="about-h">Hi, I'm Udbhav.</h2>
+    <p class="lead">I study Computer Science at SRM University-AP. I like taking an idea to something you can click, usually with a team and a deadline.</p>
+    <p>Right now I'm leading Team Kanyarasi, shortlisted for Hack With Hyderabad 4.0 at the Microsoft office in Hyderabad. 21,895 people registered.</p>
+  </div>
+  <div class="facts">
+    <div>
+      <h3>Experience and education</h3>
+      <p><strong>Associate, Next Tech Lab AP</strong><br>October 2026 to present, Amaravati</p>
+      <p><strong>B.Tech in Computer Science, SRM University-AP</strong><br>2025 to 2029</p>
+    </div>
+    <div>
+      <h3>Also in 2026</h3>
+      <p>Led a five-person team at Qiskit Fall Fest, studying accuracy and noise in quantum simulation.</p>
+      <p>Left ProofShift running unattended for six hours: 493 million simulated refund histories, with a <a href="https://github.com/Ashwath-Raj/Rockerzz-Night-Shift-/tree/main/runs/qualification/qualification-GwFlah">public log</a>.</p>
+      <p>Wrote <a href="https://medium.com/@udbhavsaikarthik/i-split-my-agents-memory-by-trust-using-hindsight-3ff2ab997489">I split my agent's memory by trust</a>, on keeping strangers' text out of public answers.</p>
+    </div>
+    <div>
+      <h3>What I work with</h3>
+      <p><strong>AI</strong><br>RAG, multi-agent orchestration, agent memory, MCP tools</p>
+      <p><strong>Code</strong><br>Python, TypeScript, JavaScript, C++</p>
+      <p><strong>Build</strong><br>FastAPI, React, Three.js, SQLite, Docker, Qiskit</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="contact" id="contact">
+  <h2>Need a teammate for the next one?</h2>
+  <a class="mail" href="mailto:udbhavsaikarthik@gmail.com">Email me</a>
+  <p><a href="https://www.linkedin.com/in/udbhav-sai-karthik-metla-17b5813b1">LinkedIn</a> <a href="https://github.com/udbhav-metla">GitHub</a> <a href="https://medium.com/@udbhavsaikarthik">Medium</a></p>
+</footer>
+
+<script src="sky.js"></script>
+</body>
+</html>
