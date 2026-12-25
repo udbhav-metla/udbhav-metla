@@ -109,7 +109,7 @@
   }
 
   function tick(now) {
-    const dt = Math.min(.05, Math.max(0, now - last) / 1000); // the first frame can be stamped before wake() ran
+    const dt = Math.min(.25, Math.max(0, now - last) / 1000); // the first frame can be stamped before wake() ran
     last = now;
     const ease = 1 - Math.exp(-dt * 7);
     p += (goal - p) * ease;

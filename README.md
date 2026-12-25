@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Udbhav Sai Karthik Metla. I build AI agents that remember, show their sources, and ask before they act. 6x hackathon winner. A constellation joins NASA Space Apps, GENESIS, Google Solution Hunt, INFINITUS and ImmersiveX." width="100%">
+<img src="assets/banner.png" alt="Udbhav Sai Karthik Metla. I build AI agents that remember, show their sources, and ask before they act. 6x hackathon winner. A constellation joins NASA Space Apps, Google Solution Hunt, GENESIS, INFINITUS and ImmersiveX." width="100%">
 
 [**Portfolio**](https://udbhav-metla.github.io/udbhav-metla/) &nbsp;&nbsp;|&nbsp;&nbsp; [**LinkedIn**](https://www.linkedin.com/in/udbhav-sai-karthik-metla-17b5813b1) &nbsp;&nbsp;|&nbsp;&nbsp; [**Medium**](https://medium.com/@udbhavsaikarthik) &nbsp;&nbsp;|&nbsp;&nbsp; [**Email**](mailto:udbhavsaikarthik@gmail.com) &nbsp;&nbsp;|&nbsp;&nbsp; [**All projects**](https://github.com/udbhav-metla?tab=repositories)
 
@@ -16,7 +16,7 @@ I'm a Computer Science undergraduate at **SRM University-AP** and an Associate a
 
 ## Achievements
 
-**6x hackathon winner**, including **NASA Space Apps**, **GENESIS 2026**, **Google Solution Hunt**, **INFINITUS '26** and **ImmersiveX Ideathon**.
+**6x hackathon winner**, including **NASA Space Apps**, **Google Solution Hunt**, **GENESIS 2026**, **INFINITUS '26** and **ImmersiveX Ideathon**.
 
 <table>
 <tr>
@@ -32,14 +32,12 @@ Our project was [NEBULITH](https://github.com/yugal-07/NEBULITH), which matches 
 
 </td>
 <td width="50%" valign="top">
-<img src="assets/win-genesis.jpg" alt="The GENESIS team of five at their table, with the gold Track Winner plate inset" width="100%">
+<img src="assets/win-google.jpg" alt="Udbhav holding up the third prize cheque from the Google Solution Hunt Challenge" width="100%">
 
-### 🥇 GENESIS 2026
-**Track winner, 1st place in our domain**
+### 🥉 Google Solution Hunt
+**3rd prize, Team Techbros**
 
-IEEE SRM University-AP · September 2026
-
-A 36-hour national-level hackathon and developer conference.
+Google Developer Groups, SRM University-AP · September 2026
 
 </td>
 </tr>
@@ -48,12 +46,14 @@ A 36-hour national-level hackathon and developer conference.
 <table>
 <tr>
 <td width="33%" valign="top">
-<img src="assets/win-google.jpg" alt="Udbhav holding up the third prize cheque from the Google Solution Hunt Challenge" width="100%">
+<img src="assets/win-genesis.jpg" alt="Gold GENESIS 2026 plate engraved Track Winner, from the IEEE SRM University-AP Student Chapter" width="100%">
 
-### 🥉 Google Solution Hunt
-**3rd prize, Team Techbros**
+### 🥇 GENESIS 2026
+**Track winner, 1st place in our domain**
 
-Google Developer Groups, SRM University-AP · September 2026
+IEEE SRM University-AP · September 2026
+
+A 36-hour national-level hackathon and developer conference.
 
 </td>
 <td width="33%" valign="top">
