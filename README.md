@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Udbhav Sai Karthik Metla. I build AI agents that remember, show their sources, and ask before they act. A constellation joins five 2026 results: INFINITUS 2nd, ImmersiveX 3rd, GENESIS track winner, Google Solution Hunt 3rd, Space Apps winner." width="100%">
+<img src="assets/banner.png" alt="Udbhav Sai Karthik Metla. I build AI agents that remember, show their sources, and ask before they act. 6x hackathon winner. A constellation joins INFINITUS, ImmersiveX, GENESIS, Google Solution Hunt and NASA Space Apps." width="100%">
 
 [**LinkedIn**](https://www.linkedin.com/in/udbhav-sai-karthik-metla-17b5813b1) &nbsp;&nbsp;|&nbsp;&nbsp; [**Medium**](https://medium.com/@udbhavsaikarthik) &nbsp;&nbsp;|&nbsp;&nbsp; [**Email**](mailto:udbhavsaikarthik@gmail.com) &nbsp;&nbsp;|&nbsp;&nbsp; [**All projects**](https://github.com/udbhav-metla?tab=repositories)
 
@@ -16,7 +16,7 @@ I'm a Computer Science undergraduate at **SRM University-AP** and an Associate a
 
 ## Achievements
 
-Five hackathon and tech-event podiums in 2026, two of them wins.
+**6x hackathon winner.** Five of them: **NASA Space Apps**, **GENESIS 2026**, **INFINITUS '26**, **Google Solution Hunt** and **ImmersiveX Ideathon**.
 
 <table>
 <tr>
