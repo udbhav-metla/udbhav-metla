@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="Udbhav Sai Karthik Metla. I build AI agents that remember, show their sources, and ask before they act. 6x hackathon winner. A constellation joins NASA Space Apps, Google Solution Hunt, GENESIS, INFINITUS and ImmersiveX." width="100%">
 
-[**Portfolio**](https://udbhav-metla.github.io/udbhav-metla/) &nbsp;&nbsp;|&nbsp;&nbsp; [**LinkedIn**](https://www.linkedin.com/in/udbhav-sai-karthik-metla-17b5813b1) &nbsp;&nbsp;|&nbsp;&nbsp; [**Medium**](https://medium.com/@udbhavsaikarthik) &nbsp;&nbsp;|&nbsp;&nbsp; [**Email**](mailto:udbhavsaikarthik@gmail.com) &nbsp;&nbsp;|&nbsp;&nbsp; [**All projects**](https://github.com/udbhav-metla?tab=repositories)
+[**Portfolio**](https://udbhav-metla.github.io/udbhav-metla/) &nbsp;&nbsp;|&nbsp;&nbsp; [**LinkedIn**](https://www.linkedin.com/in/udbhav-sai-karthik-metla/) &nbsp;&nbsp;|&nbsp;&nbsp; [**Medium**](https://medium.com/@udbhavsaikarthik) &nbsp;&nbsp;|&nbsp;&nbsp; [**Email**](mailto:udbhavsaikarthik@gmail.com) &nbsp;&nbsp;|&nbsp;&nbsp; [**All projects**](https://github.com/udbhav-metla?tab=repositories)
 
 </div>
 
@@ -174,6 +174,6 @@ PathVerse: try out a career in a simulation before you choose it.
 
 <div align="center">
 
-**Building something, or need a teammate for a hackathon?** [Email me](mailto:udbhavsaikarthik@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/udbhav-sai-karthik-metla-17b5813b1).
+**Building something, or need a teammate for a hackathon?** [Email me](mailto:udbhavsaikarthik@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/udbhav-sai-karthik-metla/).
 
 </div>
